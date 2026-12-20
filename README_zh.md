@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Type-Claude%20Skill-8A2BE2" alt="Type">
   <img src="https://img.shields.io/badge/Tested%20on-Antigravity-blue" alt="Tested">
   <img src="https://img.shields.io/badge/Language-中文-red" alt="Language">
-  <img src="https://img.shields.io/badge/License-MIT-yellow" alt="License">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="MITNC-1.0"></a>
 </p>
 
 一个专为 **Claude** 设计的高质量长篇小说创作技能（Skill），擅长复杂叙事、感官描写、跨章节记忆管理与反馈循环，支持多种类型与成人主题（在用户授权范围内）。
@@ -68,7 +68,7 @@ deep-novel-system/
 ├── SKILL.md              # 主技能入口文件
 ├── README.md             # 英文版说明
 ├── README_zh.md          # 中文版说明（本文件）
-├── LICENSE               # MIT 许可证
+├── LICENSE               # MITNC-1.0 许可证
 ├── assets/
 │   └── template/         # 项目模板（init_novel.py 复制源）
 │       ├── config/instruction.md
@@ -153,7 +153,9 @@ python scripts/init_novel.py <目标目录> --force   # 显式确认覆盖（用
 
 ## 📄 许可证
 
-[MIT License](LICENSE)
+[MITNC-1.0](LICENSE)
+
+第三方贡献仍按原 MIT 许可授权，详见[第三方声明](THIRD_PARTY_NOTICES.md)。
 
 ## 🙏 致谢
 

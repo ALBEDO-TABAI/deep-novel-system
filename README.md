@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Type-Claude%20Skill-8A2BE2" alt="Type">
   <img src="https://img.shields.io/badge/Tested%20on-Antigravity-blue" alt="Tested">
-  <img src="https://img.shields.io/badge/License-MIT-yellow" alt="License">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="MITNC-1.0"></a>
 </p>
 
 A high-quality long-form novel writing skill designed for **Claude**, specializing in complex narratives, sensory descriptions, cross-chapter memory management, and feedback loops. Supports multiple genres and mature themes when authorized by the user.
@@ -67,7 +67,7 @@ deep-novel-system/
 ├── SKILL.md              # Main skill entry file
 ├── README.md             # This file (English)
 ├── README_zh.md          # Chinese version
-├── LICENSE               # MIT License
+├── LICENSE               # MITNC-1.0 License
 ├── assets/
 │   └── template/         # Project template (copied by init_novel.py)
 │       ├── config/instruction.md
@@ -152,7 +152,9 @@ This skill follows the [Agent Skills](https://github.com/anthropics/agent-skills
 
 ## 📄 License
 
-[MIT License](LICENSE)
+[MITNC-1.0](LICENSE)
+
+See [third-party notices](THIRD_PARTY_NOTICES.md) for contributions that retain their original MIT terms.
 
 ## 🙏 Acknowledgments
 
